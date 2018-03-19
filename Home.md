@@ -16,4 +16,5 @@ Find out what all parts are required to make it work.
 1. Arduino
 2. A RF transmitter
 3. Jumper wires
+4. Charger for the battery
 
